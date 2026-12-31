@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <rect width="1200" height="320" fill="#0b1f3a"/>
+  <rect x="0" y="300" width="1200" height="20" fill="#c9a227"/>
+  <circle cx="1050" cy="110" r="58" fill="none" stroke="#c9a227" stroke-width="10"/>
+  <circle cx="1050" cy="110" r="24" fill="#37d0b0"/>
+  <text x="70" y="130" font-family="Verdana, sans-serif" font-size="64" font-weight="bold" fill="#ffffff">wedding-shoot-guard</text>
+  <text x="72" y="195" font-family="Verdana, sans-serif" font-size="30" fill="#37d0b0">Advance, balance, delivery clocks, backup &amp; retention — audited offline</text>
+  <text x="72" y="250" font-family="Verdana, sans-serif" font-size="24" fill="#c9a227">For wedding photography &amp; cinematography studios · EN/BN drafts</text>
+</svg>
