@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "wedding-shoot-guard"
+version = "0.1.0"
+description = "Offline wedding photography booking audit: advance, balance, photo/video delivery clocks, backup and retention risk. EN/BN drafts."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Abu Samet Ibna Haque"}]
+[project.scripts]
+wedding-shoot-guard = "wedding_shoot_guard.cli:main"
+[tool.setuptools.packages.find]
+include = ["wedding_shoot_guard*"]
